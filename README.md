@@ -49,12 +49,34 @@ Currently, I'm focusing on strengthening my Data Analytics and AI portfolio by w
 ### ⚡ Energy Consumption Sustainability Analysis
 An end-to-end Data Analytics project where I cleaned, analyzed, and visualized building energy consumption data using Python, SQL, and Power BI.
 
-**Skills Used**
-- Data Cleaning
-- EDA
-- SQL
+**Tech Stack**
+- Python
+- Pandas
+- MySQL
 - Power BI
-- Dashboard Design
+- Jupyter Notebook
+
+🔗 Repository:
+https://github.com/dys0511/Energy-Consumption-Sustainability-Analysis
+
+---
+
+### 🤖 ANN Mini Project
+
+A mini project completed as part of my Artificial Neural Networks coursework. This repository contains implementations of fundamental neural network models developed using Python and Jupyter Notebook.
+
+#### Implemented Models
+- Perceptron
+- Feed Forward Neural Network
+- Competitive Learning Network
+
+**Tech Stack**
+- Python
+- NumPy
+- Jupyter Notebook
+
+🔗 Repository:
+https://github.com/dys0511/ANN-Mini-Project
 
 ---
 
